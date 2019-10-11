@@ -1,0 +1,1 @@
+請參閱 [此處](https://github.com/l10n-tw/kde-trunk-tw/wiki/Contributing)
